@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo abstracto inspirado en química */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 20% 30%, #4facfe 0%, transparent 50%),
+              radial-gradient(circle at 80% 20%, #43e97b 0%, transparent 50%),
+              radial-gradient(circle at 50% 80%, #9f7aea 0%, transparent 50%),
+              #0f2027; /* fondo base oscuro para contraste */
+  background-attachment: fixed;
+  color: #fff;
+  line-height: 1.7;
+}
+
+/* Contenedor principal */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 25px;
+}
+
+/* Contenido principal con estilo abstracto */
+main {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(15px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+  animation: fadeIn 1.5s ease;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #a0f6ff;
+  text-shadow: 0 0 10px #00f2fe;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #c3ffef;
+  margin-bottom: 15px;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #f0f0f0;
+  text-align: justify;
+}
+
+/* Imágenes con efecto abstracto */
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 0 20px rgba(0, 242, 254, 0.4);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 0 30px rgba(67, 233, 123, 0.5);
+}
+
+/* Barra lateral */
+aside {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(0, 242, 254, 0.15);
+  animation: fadeIn 2s ease;
+}
+
+aside h3 {
+  color: #a0f6ff;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  background: rgba(0, 242, 254, 0.15);
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+  color: #e3faff;
+}
+
+aside li:hover {
+  background: rgba(67, 233, 123, 0.3);
+  transform: translateX(7px);
+}
+
+/* Footer abstracto */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  color: #a0f6ff;
+  border-top: 3px solid #43e97b;
+  box-shadow: 0 -5px 20px rgba(0, 242, 254, 0.15);
+}
+
+/* Animaciones suaves */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
